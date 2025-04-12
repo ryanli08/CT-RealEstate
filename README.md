@@ -13,7 +13,7 @@ This project focuses on analyzing and forecasting the Connecticut real estate ma
 ---
 
 ## Installation
-1. Prerequisites:
+1. Dependencies (Anoconda environment recommended):
    1. Python >= 3.9
    2. Streamlit = 1.44.0
    3. scikit-learn >= 1.5.1
@@ -21,5 +21,7 @@ This project focuses on analyzing and forecasting the Connecticut real estate ma
    5. numpy >= 1.26.4
 2. Clone the repository:
    git clone https://github.com/username/CSE6242_Ct_RealEstate.git
-3. Run the application:
+3. Go to the project directory
+4. Run the application:
    ```streamlit run app.py```
+Note: it may takes several seconds for machine learning page to fully load
