@@ -4,6 +4,15 @@ import streamlit.components.v1 as components
 def show_dashboard_page():
     st.title("Connecticut Real Estate Market Analysis")
 
+    st.write("""
+    Welcome to the interactive dashboard offering key insights into Connecticut’s real estate market. 
+    Navigate through home sales trends, sale amount maps, and sales ratio analysis using the sidebar.
+    """)
+    
+    st.sidebar.header("Navigation")
+    pages = ["Home Sales", "Sale Amount Map", "Sales Ratio Map", "Insights", "About"]
+    selection = st.sidebar.radio("Jump to Section", pages)
+
     # 1) Number of Homes Sold in Connecticut by Town
     dashboard1 = """
     <div class='tableauPlaceholder' id='viz1744165815672' style='position: relative'>
@@ -122,25 +131,44 @@ def show_dashboard_page():
     </script>
     """
 
-    ##################
-    # Streamlit Layout
-    ##################
 
-    # Dashboard 1
-    st.markdown("### Number of Homes Sold in Connecticut by Town")
-    # No internal scroll, so scrolling=False. Increase 'height' if needed.
-    components.html(dashboard1, height=1300, scrolling=False)
+    if selection == "Home Sales":
+        st.header("Number of Homes Sold in Connecticut by Town")
+        st.write("Explore the distribution of home sales across Connecticut towns.")
+        components.html(dashboard1, width=1900, height=1300, scrolling=False)
 
-    # Dashboard 2
-    st.markdown("### Map - Sale Amount")
-    components.html(dashboard2, height=1300, scrolling=False)
+    elif selection == "Sale Amount Map":
+        st.header("Map - Sale Amount")
+        st.write("Visualize sale amounts across Connecticut with this interactive map.")
+        components.html(dashboard2, width=1900, height=1300, scrolling=False)
 
-    # Dashboard 3
-    st.markdown("### Map - Sales Ratio")
-    components.html(dashboard3, height=1300, scrolling=False)
+    elif selection == "Sales Ratio Map":
+        st.header("Map - Sales Ratio")
+        st.write("Analyze the sales ratio across regions in Connecticut.")
+        components.html(dashboard3, width=1900, height=1300, scrolling=False)
 
-    st.write(
-        "Tip: If part of a dashboard is still cut off, try increasing `height` "
-        "in `components.html(...)` or adjust the `vizElement.style.height` "
-        "in the embedded HTML snippet."
-    )
+    elif selection == "Insights":
+        st.header("Insights & Analysis")
+        st.markdown("""
+        **Key Observations:**
+        - Home sales vary significantly across different towns.
+        - The sale amount map highlights hotspots and market trends.
+        - Sales ratio analysis provides perspective on regional performance.
+        """)
+        st.write("Additional interactive elements or future deep-dives into the data can be implemented in this section.")
+
+    elif selection == "About":
+        st.header("About This Study")
+        st.markdown("""
+        **List of Innovations:**  
+        1. The project leverages interactive data visualization to transform complex real estate data into intuitive visual formats - such as charts, geographic maps, and histograms – making it easier for users to grasp market trends and gain property-specific insights.
+        2. Our platform integrates machine learning techniques, including neural networks, gradient boosting, and ridge regression to predict real estate prices. By comparing multiple models, it ensures the overall best accuracy and reliability in property valuation predictions. 
+        3. It is customized specifically for the Connecticut real estate market, combining detailed historical data with robust forecasting tools to provide localized, actionable insights for buyers, sellers, policymakers, etc.         
+        
+        **Data Sources:**  
+        The primary dataset used in this study is [“Real Estate Sales 2001-2022 GL”](https://data.ct.gov/Housing-and-Development/Real-Estate-Sales-2001-2022-GL/5mzw-sjtu/about_data), published by the Connecticut Office of Policy and Management.  
+        It contains 1,097,629 records across 14 columns, with a total file size of 125.2 MB.
+        
+        **Created By:**  
+        Sirui Tang, Xiaoyu Fu, Ryan Li, Ankur Sanghi, Neil Thayamballi
+        """)
