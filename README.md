@@ -12,7 +12,7 @@ This project focuses on analyzing and forecasting the Connecticut real estate ma
 
 ---
 
-## Installation
+## Getting Started
 1. Dependencies (Anoconda environment recommended):
    1. Python >= 3.9
    2. Streamlit = 1.44.0
@@ -20,8 +20,16 @@ This project focuses on analyzing and forecasting the Connecticut real estate ma
    4. pandas >= 2.2.2
    5. numpy >= 1.26.4
 2. Clone the repository:
+   ```shell
    git clone https://github.com/username/CSE6242_Ct_RealEstate.git
+   ```
 3. Go to the project directory
-4. Run the application:
-   ```streamlit run app.py```
+   ```shell
+   cd CSE6242_Ct_RealEstate
+   ```
+5. Run the application on command lines:
+   ```shell
+   streamlit run app.py
+   ```
+
 Note: it may takes several seconds for machine learning page to fully load
