@@ -1,35 +1,33 @@
-# CSE6242_Ct_RealEstate
+# Connecticut Real Estate Price Prediction & Visualization
 
-## Project Overview
-This project focuses on analyzing and forecasting the Connecticut real estate market using machine learning models and data visualization techniques. It includes tools for predicting property prices, exploring market trends, and visualizing key metrics.
+This project analyzes Connecticut real estate sales from 2001–2022 and visualizes market trends across towns, zip codes, and property types. It combines exploratory data analysis, geospatial visualization, and machine learning models to understand historical patterns and support price prediction.
 
----
+## Objectives
+- Explore price trends by region, property type, and time
+- Visualize appreciation and transaction volume across Connecticut
+- Build a supervised learning model to predict sale prices using property and location features
 
-## Features
-- **Machine Learning Models**: Predict property prices based on historical data.
-- **Data Visualization**: Interactive dashboards for exploring sales trends and ratios.
-- **Dynamic Filtering**: Filter data by town, property type, and year.
+## Methods
+- Data cleaning and feature engineering on statewide property transaction data
+- Exploratory analysis of distributions, seasonality, and geographic variation
+- Training and evaluation of regression models (e.g., Gradient Boosting / Tree-based models)
+- Interactive visualizations (e.g., choropleth maps, trend plots) to present insights
 
----
+## Tech Stack
+- Python, Pandas, NumPy, scikit-learn
+- Jupyter Notebooks
+- D3.js / JavaScript for interactive visuals
+- Git & GitHub for version control
 
-## Getting Started
-1. Dependencies (Anoconda environment recommended):
-   1. Python >= 3.9
-   2. Streamlit = 1.44.0
-   3. scikit-learn >= 1.5.1
-   4. pandas >= 2.2.2
-   5. numpy >= 1.26.4
-2. Clone the repository:
-   ```shell
-   git clone https://github.com/username/CSE6242_Ct_RealEstate.git
-   ```
-3. Go to the project directory
-   ```shell
-   cd CSE6242_Ct_RealEstate
-   ```
-5. Run the application on command lines:
-   ```shell
-   streamlit run app.py
-   ```
+## Structure
+- `data/` – cleaned datasets or sample data
+- `notebooks/` – analysis and modeling notebooks
+- `scripts/` – data processing and modeling scripts
+- `visualizations/` or `static/` – frontend / D3 assets
+- `images/` – saved figures
+- `README.md` – project overview
 
-Note: it may takes several seconds for machine learning page to fully load
+## Author
+**Ryan Li**  
+M.S. Computer Science (Machine Learning), Georgia Tech  
+GitHub: [@ryanli08](https://github.com/ryanli08)
