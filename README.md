@@ -1,6 +1,6 @@
 # Connecticut Real Estate Price Prediction & Visualization
+This project analyzes Connecticut real estate sales from 2001–2022 and visualizes housing market trends across towns, zip codes, and property types. Built as an interactive **Streamlit web application**, it combines exploratory data analysis, geospatial visualization, and machine learning–based price prediction. Users can explore dynamic dashboards, filter by location and property type, and gain insights into long-term market patterns and valuation trends.
 
-This project analyzes Connecticut real estate sales from 2001–2022 and visualizes market trends across towns, zip codes, and property types. It combines exploratory data analysis, geospatial visualization, and machine learning models to understand historical patterns and support price prediction.
 
 ## Objectives
 - Explore price trends by region, property type, and time
@@ -27,7 +27,5 @@ This project analyzes Connecticut real estate sales from 2001–2022 and visuali
 - `images/` – saved figures
 - `README.md` – project overview
 
-## Author
-**Ryan Li**  
-M.S. Computer Science (Machine Learning), Georgia Tech  
-GitHub: [@ryanli08](https://github.com/ryanli08)
+## Authors
+This project was developed as part of the CSE6242 Data and Visual Analytics course at Georgia Tech by Ryan Li and team members.
